@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.14.0"
+  version: "0.15.0"
   # Zig packages zsasa is built from, as resolved from build.zig.zon. Since
   # 0.14.0 zsasa takes only the `ztraj-io` module of ztraj (`.io_only = true`),
   # so ztraj's own (lazy) zsasa dependency is never needed and ztraj is the
@@ -32,7 +32,7 @@ recipe:
 
 source:
   - url: https://github.com/N283T/zsasa/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 275b56407a5200bdd16f17dd08ae5db5d352ce6a96688103137b8328a69a7d62
+    sha256: e81c2632909a3771cdb878e255c6064c9ffd2ab0f6b9f08d8218629070586244
   # Zig package dependencies. `zig build` would download these; the build has
   # no network access, so they are listed here and handed to Zig as local
   # directories (see build.sh).
